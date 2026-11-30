@@ -390,7 +390,7 @@ aside:
   # 公告卡片
   card_announcement:
     enable: true
-    content: This is my Blog
+    content: 成都蓉城脸都不要了！
   # 最新文章卡片
   card_recent_post:
     enable: true
