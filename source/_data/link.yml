@@ -10,15 +10,15 @@
       avatar: https://avatars.githubusercontent.com/u/62684955
       descr: 57U的博客
 
-    - name: XiNian_dada's Blog
-      link: https://leeinx.com
-      avatar: https://q1.qlogo.cn/g?b=qq&nk=2188349576&s=0
-      descr: 李文亚教授的博客
-
     - name: 数字田园的悠然漫步
       link: https://blog.gardenwalk.moe
       avatar: https://blog.gardenwalk.moe/wp-content/uploads/1737602734-icon.png
       descr: 采菊东篱下，悠然见南山。
+
+    - name: Brotherhood of SCU
+      link: https://scubro.dev/
+      avatar: /images/scubro.png
+      descr: 四川大学开源社区
 
 - class_name: 我的工具
   link_list:
